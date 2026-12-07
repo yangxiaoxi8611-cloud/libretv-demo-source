@@ -1,0 +1,25 @@
+{
+  "code": 1,
+  "msg": "数据列表",
+  "page": 1,
+  "pagecount": 1,
+  "limit": "20",
+  "total": 1,
+  "list": [
+    {
+      "vod_id": 1,
+      "vod_name": "公版电影测试片单 大雄兔 钢铁之泪 苹果示例 测试",
+      "vod_pic": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg",
+      "vod_remarks": "公版素材 3集",
+      "type_name": "测试",
+      "vod_year": "2026",
+      "vod_area": "公版",
+      "vod_lang": "英语",
+      "vod_director": "Blender Foundation",
+      "vod_actor": "开放授权素材",
+      "vod_play_from": "demo",
+      "vod_play_url": "大雄兔$https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8#钢铁之泪$https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8#苹果示例流$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",
+      "vod_content": "仅包含无版权限制的公版影片与官方公开的 HLS 示例流，用于验证 LibreTV 的搜索、详情与播放链路。大雄兔（Big Buck Bunny）与钢铁之泪（Tears of Steel）为 Blender 基金会 CC BY 3.0 授权作品，苹果示例流为 Apple 官方公开测试流。"
+    }
+  ]
+}
